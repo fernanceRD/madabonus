@@ -4,51 +4,135 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171c70">
 <title>MadaBonus</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif;padding:20px}
-header{font-size:25px;font-weight:bold;margin:15px 0 25px}
-header span{color:#8b7cff}
-.balance{background:linear-gradient(135deg,#3158d8,#7544c8);padding:25px;border-radius:20px}
-.balance small{opacity:.8}
-.balance h1{font-size:36px;margin:12px 0}
-button{border:0;border-radius:12px;padding:14px;background:#8065f5;color:white;font-weight:bold}
-h3{margin-top:28px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#171f35;padding:20px;border-radius:16px}
-.card b{display:block;font-size:22px;margin-top:8px}
-.action{width:100%;margin-top:12px}
-nav{display:flex;justify-content:space-around;background:#171f35;padding:16px 5px;border-radius:16px;margin-top:25px;font-size:12px}
-nav span{cursor:pointer}
-.note{color:#aeb8d0;font-size:12px;line-height:1.5}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:#f3f4ff;color:#20234a;
+ padding-bottom:85px
+}
+header{
+ background:linear-gradient(135deg,#111c72,#6926d9);
+ color:white;padding:22px 18px 30px;
+ border-radius:0 0 28px 28px
+}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:900}
+.logo span{color:#ffd34d}
+.avatar{
+ background:#fff;color:#5927cf;border-radius:50%;
+ width:42px;height:42px;display:grid;
+ place-items:center;font-weight:bold
+}
+.welcome{margin-top:25px}
+.welcome small{opacity:.8}
+.welcome h2{margin:7px 0}
+.level{font-size:12px;opacity:.85}
+.balance{
+ margin:20px 16px 0;background:white;
+ border-radius:20px;padding:20px;
+ box-shadow:0 5px 20px #2222
+}
+.balance-top{display:flex;justify-content:space-between}
+.points{font-size:32px;font-weight:900;color:#5624ca;margin:12px 0}
+.gold{color:#e6a500}
+.subtitle{font-size:12px;color:#777}
+.section{padding:20px 16px 0}
+.section-title{display:flex;justify-content:space-between;align-items:center}
+.section h3{margin:0 0 14px}
+.grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:10px
+}
+.tile{
+ background:white;border-radius:17px;padding:16px 5px;
+ text-align:center;box-shadow:0 3px 12px #2221;
+ font-size:13px;font-weight:bold
+}
+.tile .emoji{font-size:27px;display:block;margin-bottom:8px}
+.task{
+ background:white;border-radius:15px;padding:14px;
+ margin-bottom:10px;display:flex;align-items:center;
+ gap:12px;box-shadow:0 3px 12px #2221
+}
+.task .emoji{font-size:25px}
+.task small{display:block;color:#777;margin-top:5px}
+.reward{margin-left:auto;color:#642bd5;font-weight:bold}
+.banner{
+ margin:20px 16px;background:linear-gradient(120deg,#642bd5,#222c91);
+ color:white;padding:18px;border-radius:18px
+}
+.banner p{font-size:13px;margin-bottom:0}
+nav{
+ position:fixed;bottom:0;left:0;right:0;
+ background:white;display:flex;justify-content:space-around;
+ padding:12px 4px 17px;box-shadow:0 -3px 15px #2222
+}
+nav a{text-decoration:none;color:#777;font-size:11px;text-align:center}
+nav b{display:block;font-size:21px;margin-bottom:4px}
+nav .active{color:#642bd5;font-weight:bold}
 </style>
 </head>
 <body>
-<header>🇲🇬 Mada<span>Bonus</span></header>
+<header>
+ <div class="top">
+  <div class="logo">Mada<span>Bonus</span></div>
+  <div class="avatar">MB</div>
+ </div>
+ <div class="welcome">
+  <small>Bienvenue sur MadaBonus 👋</small>
+  <h2>Prêt à découvrir tes missions ?</h2>
+  <div class="level">Espace membre · Version de démonstration</div>
+ </div>
+</header>
 
-<section class="balance">
-<small>Mon solde de démonstration</small>
-<h1>0 Points</h1>
-<small>Bienvenue sur MadaBonus !</small>
-</section>
-
-<h3>Mon espace</h3>
-<div class="cards">
-<div class="card">🎬<b>Vidéos</b><small>Publicités à découvrir</small></div>
-<div class="card">🎯<b>Missions</b><small>Découvrir les missions</small></div>
-<div class="card">👥<b>Parrainage</b><small>Inviter des amis</small></div>
-<div class="card">💳<b>Portefeuille</b><small>Consulter les options</small></div>
+<div class="balance">
+ <div class="balance-top">
+  <strong>Mon solde</strong>
+  <span class="gold">★ Points</span>
+ </div>
+ <div class="points">0 points</div>
+ <div class="subtitle">Solde de démonstration — aucun retrait disponible</div>
 </div>
 
-<h3>Bienvenue !</h3>
-<p class="note">MadaBonus est en construction. Les points affichés sont fictifs. Aucun paiement ni récompense réelle n'est encore activé.</p>
+<div class="section">
+ <div class="section-title"><h3>Découvrir</h3></div>
+ <div class="grid">
+  <div class="tile"><span class="emoji">🎯</span>Missions</div>
+  <div class="tile"><span class="emoji">🎮</span>Jeux</div>
+  <div class="tile"><span class="emoji">🧠</span>Quiz</div>
+  <div class="tile"><span class="emoji">🎬</span>Vidéos</div>
+  <div class="tile"><span class="emoji">👥</span>Parrainage</div>
+  <div class="tile"><span class="emoji">🎁</span>Bonus</div>
+ </div>
+</div>
+
+<div class="banner">
+ <strong>💜 Bienvenue dans MadaBonus !</strong>
+ <p>Découvre les différentes fonctionnalités de ton espace.</p>
+</div>
+
+<div class="section">
+ <h3>Exemples de missions</h3>
+ <div class="task">
+  <span class="emoji">📱</span>
+  <div><strong>Découvrir MadaBonus</strong><small>Mission de démonstration</small></div>
+  <span class="reward">Voir ›</span>
+ </div>
+ <div class="task">
+  <span class="emoji">🧩</span>
+  <div><strong>Découvrir les quiz</strong><small>Mission de démonstration</small></div>
+  <span class="reward">Voir ›</span>
+ </div>
+</div>
 
 <nav>
-<span>🏠 Accueil</span>
-<span>🎬 Vidéos</span>
-<span>🎯 Missions</span>
-<span>👤 Profil</span>
+ <a class="active" href="#"><b>⌂</b>Accueil</a>
+ <a href="#"><b>🎯</b>Missions</a>
+ <a href="#"><b>🎁</b>Bonus</a>
+ <a href="#"><b>👤</b>Profil</a>
 </nav>
 </body>
 </html>
